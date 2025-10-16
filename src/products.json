@@ -1,0 +1,47 @@
+[
+  {
+    "id": "m-corpus-vs",
+    "name": "M Corpus VS",
+    "type": "power-wheelchair",
+    "features": ["standing", "outdoor", "high-torque", "suspension", "tilt", "recline"],
+    "regions": ["SE", "DE", "ES", "NO"],
+    "userTypes": ["clinician", "end-user"],
+    "blurb": "Mid-wheel drive with standing function, confident outdoors."
+  },
+  {
+    "id": "f3-corpus",
+    "name": "F3 Corpus",
+    "type": "power-wheelchair",
+    "features": ["compact", "indoor", "maneuverable", "tight-turning"],
+    "regions": ["SE", "NO", "DK"],
+    "userTypes": ["end-user", "clinician"],
+    "blurb": "Front-wheel drive, compact for indoor spaces."
+  },
+  {
+    "id": "m3-corpus",
+    "name": "M3 Corpus",
+    "type": "power-wheelchair",
+    "features": ["outdoor", "indoor", "comfort", "suspension"],
+    "regions": ["SE", "DE", "ES"],
+    "userTypes": ["end-user", "distributor", "clinician"],
+    "blurb": "Balanced indoor/outdoor performance with comfort."
+  },
+  {
+    "id": "k300-ps",
+    "name": "K300 PS Jr.",
+    "type": "pediatric-power",
+    "features": ["pediatric", "compact", "indoor", "adjustable"],
+    "regions": ["SE", "DE"],
+    "userTypes": ["clinician", "distributor"],
+    "blurb": "Pediatric fit, adjustable seating, indoor agility."
+  },
+  {
+    "id": "cushion-roho",
+    "name": "ROHO® Quadtro Select Cushion",
+    "type": "cushion",
+    "features": ["pressure-relief", "skin-protection", "posture"],
+    "regions": ["SE", "DE", "ES", "NO", "DK"],
+    "userTypes": ["clinician", "end-user", "distributor"],
+    "blurb": "Air-cell cushion for pressure management and posture."
+  }
+]
